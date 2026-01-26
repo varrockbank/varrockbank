@@ -5,10 +5,8 @@ I'm Louis. My Background:
 
 My current project focus:
 - **MarketBuffer** - Agentic IDE to research, development, operate algo trading strategies
+  - https://marketbuffer.com/
 - **buffee** - performant, hackable, embeddable text editor and TUI on the web
+  - https://varrockbank.github.io/buffee/
 
-## Preferred Tech 
-
-- VanillaJS
-- Go
-- Unix
+Sample works: https://varrockbank.github.io/capstones
