@@ -1,4 +1,4 @@
-I'm Louis. My Background:
+I'm Ken. My Background:
 
 - **Currently:** MSC in Quantitative Finance student in the Netherlands
 - **Previously:** SWE at Google, Amazon, Remitly. Discretionary trading US equities. 
